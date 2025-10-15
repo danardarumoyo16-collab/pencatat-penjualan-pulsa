@@ -1,0 +1,28 @@
+:root{
+  --bg:#f6f9ff;
+  --card:#ffffff;
+  --accent:#0d6efd;
+}
+body{
+  background:var(--bg);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+.card { border-radius:12px; box-shadow:0 6px 18px rgba(15,23,42,0.06); }
+.navbar-brand{ font-size:1.05rem; }
+#suggestions {
+  position: absolute;
+  background: #fff;
+  border: 1px solid #e6eef8;
+  width: 100%;
+  z-index: 20;
+  max-height: 160px;
+  overflow-y: auto;
+  border-radius:8px;
+}
+#suggestions .item { padding:8px 10px; cursor:pointer; }
+#suggestions .item:hover { background:#f1f5f9; }
+@media (max-width:576px){
+  .card h5 { font-size:1rem; }
+  .navbar-brand { font-size:0.95rem; }
+}
+.badge-small { font-size:0.72rem; padding:0.35em 0.45em; }
